@@ -113,36 +113,32 @@ vscode "zhuangtongfa.material-theme" # Atom's iconic One Dark theme
 
 ## Language/Library Support
 
-vscode "astro-build.astro-vscode" # Language support for Astro
-vscode "bierner.markdown-preview-github-styles" # Changes VS Code's built-in markdown preview to match Github's style
 vscode "bradlc.vscode-tailwindcss" # Intelligent Tailwind CSS tooling for VS Code
 vscode "burkeholland.simple-react-snippets" # Dead simple React snippets you will actually use
+vscode "charliermarsh.ruff" # A Visual Studio Code extension with support for the Ruff linter and formatter for Python.
 vscode "dbaeumer.vscode-eslint" # Integrates ESLint JavaScript into VS Code.
 vscode "editorconfig.editorconfig" # EditorConfig Support for VS Code
 vscode "esbenp.prettier-vscode" # Code formatter using prettier
 vscode "foxundermoon.shell-format" # A formatter for shell scripts, Dockerfile, gitignore, dotenv, /etc/hosts, jvmoptions, and other file types
 vscode "github.vscode-github-actions" # GitHub Actions workflows and runs for github.com hosted repositories
-vscode "grafana.grafana-alloy" # Grafana Alloy support
-vscode "hashicorp.terraform" # Syntax highlighting and autocompletion for Terraform
 vscode "james-yu.latex-workshop" # Boost LaTeX typesetting efficiency with preview, compile, autocomplete, colorize, and more
-vscode "mikestead.dotenv" # Support for dotenv file syntax
 vscode "ms-azuretools.vscode-docker" # Makes it easy to create, manage, and debug containerized applications.
-vscode "ms-python.black-formatter" # Formatting support for Python files using the Black formatter.
 vscode "ms-python.debugpy" # Python Debugger extension using debugpy
 vscode "ms-python.python" # Python language support
 vscode "ms-python.vscode-pylance" # A performant, feature-rich language server for Python in VS Code
 vscode "ms-python.vscode-python-envs" # Provides a unified python environment experience
 vscode "ms-toolsai.jupyter" # Jupyter notebook support, interactive programming and computing that supports Intellisense, debugging and more.
+vscode "ms-vscode.cmake-tools" # Extended CMake support in Visual Studio Code
+vscode "ms-vscode.cpptools" # C/C++ IntelliSense, debugging, and code browsing.
 vscode "ms-vscode.makefile-tools" # Provide makefile support in VS Code
 vscode "ms-vscode-remote.remote-containers" # Open any folder or repository inside a Docker container and take advantage of Visual Studio Code's full feature set.
 vscode "ms-vscode.vscode-js-profile-flame" # Flame graph visualizer for Heap and CPU profiles taken from the JavaScript debugger
 vscode "orta.vscode-jest" # Use Facebook's Jest With Pleasure
 vscode "oxc.oxc-vscode" # Oxlint and Oxfmt editor integration
-vscode "prisma.prisma" # Adds syntax highlighting, formatting, auto-completion, jump-to-definition and linting for .prisma files
 vscode "redis.redis-for-vscode" # Visually interact with data and build queries in Redis
 vscode "rust-lang.rust-analyzer" # Rust language support for Visual Studio Code
 vscode "tamasfe.even-better-toml" # Fully-featured TOML support
-vscoe "typescriptteam.native-preview" # TypeScript and JavaScript language support powered by the native TypeScript language server
+vscode "typescriptteam.native-preview" # TypeScript and JavaScript language support powered by the native TypeScript language server
 vscode "vitest.explorer" # A Vite-native testing framework. It's fast!
 
 ## Utilities
@@ -150,7 +146,6 @@ vscode "vitest.explorer" # A Vite-native testing framework. It's fast!
 vscode "arcanis.vscode-zipfs" # Easily inspect and modify files stored within zip archives
 vscode "gitHub.remotehub" # Remotely browse and edit any GitHub repository
 vscode "github.vscode-pull-request-github" # Pull Request and Issue Provider for GitHub
-vscode "ms-vscode.azure-repos" # Remotely browse and edit any Azure Repos
 vscode "ms-vscode.remote-repositories" # Remotely browse and edit git repositories
 vscode "ms-azuretools.vscode-containers" # Makes it easy to create, manage, and debug containerized applications
 vscode "ms-vsliveshare.vsliveshare" # Real-time collaborative development from the comfort of your favorite tools
