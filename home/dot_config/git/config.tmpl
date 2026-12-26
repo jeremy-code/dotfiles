@@ -7,10 +7,11 @@
 	gpgsign = true
 
 [core]
-  editor = code
+  editor = code --wait
   ignorecase = false
 
 [diff]
+  external = difft
   guitool = vscode
   guiDefault = true
 
@@ -25,6 +26,7 @@
 	defaultBranch = main
 
 [merge]
+  conflictstyle = zdiff3
   guitool = vscode
   guiDefault = true
 
@@ -36,3 +38,15 @@
 
 [submodule]
 	recurse = true
+
+[rebase]
+  autoStash = true
+
+[clone]
+  recurseSubmodules = true
+
+[fetch]
+  prune = true
+
+[rerere]
+  enabled = true
