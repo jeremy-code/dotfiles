@@ -1,7 +1,6 @@
 # Filesystem Options
 
 --output "~/Downloads/%(title)s.%(ext)s"
---cookies-from-browser firefox
 
 # Video Format Options
 
