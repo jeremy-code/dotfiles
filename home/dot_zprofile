@@ -44,6 +44,7 @@ typeset -U path fpath
 path=(
   "${HOME}/.local/bin" # User-specific executable files may be stored in "${HOME}/.local/bin"
   "${XDG_DATA_HOME}/cargo/bin"
+  "${HOME}/.docker/bin"
   "${path[@]}"
 )
 
