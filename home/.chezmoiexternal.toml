@@ -1,39 +1,40 @@
 # "${XDG_DATA_HOME}/oh-my-zsh"
 [".local/share/oh-my-zsh"]
-type            = "archive"
-url             = "https://github.com/ohmyzsh/ohmyzsh/archive/master.tar.gz"
-exact           = true
-stripComponents = 1
-refreshPeriod   = "72h"
+type = "git-repo"
+url = "https://github.com/ohmyzsh/ohmyzsh.git"
+refreshPeriod = "72h"
+clone.args = ["--depth=1", "--single-branch", "--no-tags"]
+pull.args = ["--ff-only"]
 
 # "${ZSH_CUSTOM}/plugins/zsh-autosuggestions"
 [".config/oh-my-zsh/plugins/zsh-autosuggestions"]
-type            = "archive"
-url             = "https://github.com/zsh-users/zsh-autosuggestions/archive/master.tar.gz"
-exact           = true
-stripComponents = 1
-refreshPeriod   = "72h"
+type = "git-repo"
+url = "https://github.com/zsh-users/zsh-autosuggestions.git"
+refreshPeriod = "72h"
+clone.args = ["--depth=1", "--single-branch", "--no-tags"]
+pull.args = ["--ff-only"]
 
 # "${ZSH_CUSTOM}/plugins/zsh-history-substring-search"
 [".config/oh-my-zsh/plugins/zsh-history-substring-search"]
-type            = "archive"
-url             = "https://github.com/zsh-users/zsh-history-substring-search/archive/master.tar.gz"
-exact           = true
-stripComponents = 1
-refreshPeriod   = "72h"
+type = "git-repo"
+url = "https://github.com/zsh-users/zsh-history-substring-search.git"
+refreshPeriod = "72h"
+clone.args = ["--depth=1", "--single-branch", "--no-tags"]
+pull.args = ["--ff-only"]
+
 
 # "${ZSH_CUSTOM}/plugins/zsh-syntax-highlighting"
 [".config/oh-my-zsh/plugins/zsh-syntax-highlighting"]
-type            = "archive"
-url             = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/master.tar.gz"
-exact           = true
-stripComponents = 1
-refreshPeriod   = "72h"
+type = "git-repo"
+url = "https://github.com/zsh-users/zsh-syntax-highlighting.git"
+refreshPeriod = "72h"
+clone.args = ["--depth=1", "--single-branch", "--no-tags"]
+pull.args = ["--ff-only"]
 
 # See https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-small.bin for more information
 # "${XDG_DATA_HOME}/whisper/ggml-small.bin"
 # No refresh period; redownload with `chezmoi -R apply`.
 [".local/share/whisper/ggml-small.bin"]
-type            = "file"
-url             = "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin"
+type = "file"
+url = "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin"
 checksum.sha256 = "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
