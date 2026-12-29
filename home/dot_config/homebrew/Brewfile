@@ -10,6 +10,7 @@ tap "terraform-linters/tap", trusted: true
 brew "ast-grep" # Code searching, linting, rewriting
 brew "bun" # Incredibly fast JavaScript runtime, bundler, test runner, and package manager
 brew "chezmoi" # Manage your dotfiles across multiple diverse machines, securely
+brew "cogapp" # Small bits of Python computation for static files
 brew "deno" # Secure runtime for JavaScript and TypeScript
 brew "difftastic" # Diff that understands syntax
 brew "fd" # Simple, fast and user-friendly alternative to find
@@ -34,6 +35,7 @@ brew "shfmt" # Autoformat shell script source code
 brew "shellcheck" # Static analysis and lint tool, for (ba)sh scripts
 brew "tokei" # Program that allows you to count code, quickly
 brew "tree" # Display directories as trees (with optional color/HTML output)
+brew "typos-cli" # Source code spell checker
 brew "yamllint" # Linter for YAML files
 brew "zsh-completions" # Additional completion definitions for zsh
 
