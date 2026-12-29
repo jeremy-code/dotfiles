@@ -18,6 +18,7 @@ brew "git" # Distributed revision control system
 brew "git-lfs" # Git extension for versioning large files
 brew "gnupg" # GNU Pretty Good Privacy (PGP) package
 brew "hashicorp/tap/terraform", trusted: true # Tool to build, change, and version infrastructure
+brew "httpie" # User-friendly cURL replacement (command-line HTTP client)
 brew "latexindent" # Add indentation to LaTeX files
 brew "markdownlint-cli" # CLI for Node.js style checker and lint tool for Markdown files
 brew "nodenv" # Manage multiple NodeJS versions
