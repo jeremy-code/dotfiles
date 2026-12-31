@@ -50,6 +50,7 @@ brew "internetarchive" # Python wrapper for the various Internet Archive APIs
 brew "imagemagick" # Tools and libraries to manipulate images in many formats
 brew "librsvg" # Library to render SVG files using Cairo
 brew "mas" if OS.mac? # Mac App Store command-line interface
+brew "ncdu" # NCurses Disk Usage
 brew "netcat" # Utility for managing network connections
 brew "ocrmypdf" # Adds an OCR text layer to scanned PDF files
 brew "pdfgrep" # Search PDFs for strings matching a regular expression
